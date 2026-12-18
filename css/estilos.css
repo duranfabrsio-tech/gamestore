@@ -1,0 +1,130 @@
+:root {
+  --purple: #8b5cf6;
+  --purple-dark: #7c3aed;
+  --bg-main: #0f0f1a;
+  --bg-card: #1a1a2e;
+}
+
+body { background-color: var(--bg-main) !important; }
+
+.text-purple { color: var(--purple) !important; }
+.bg-purple { background-color: var(--purple) !important; }
+.border-purple { border-color: var(--purple) !important; }
+.bg-dark-2 { background-color: var(--bg-card) !important; }
+
+.btn-purple {
+  background-color: var(--purple);
+  border-color: var(--purple);
+  color: #fff;
+}
+.btn-purple:hover {
+  background-color: var(--purple-dark);
+  border-color: var(--purple-dark);
+  color: #fff;
+}
+.btn-outline-purple {
+  color: var(--purple);
+  border-color: var(--purple);
+}
+.btn-outline-purple:hover,
+.btn-outline-purple.active {
+  background-color: var(--purple);
+  border-color: var(--purple);
+  color: #fff;
+}
+
+/* Logo de Abantia */
+.logo-nav { height: 38px; width: auto; }
+.logo-footer { height: 44px; width: auto; }
+
+/* Navbar */
+.navbar .nav-link:hover { color: var(--purple); }
+.badge-carrito {
+  font-size: 0.65rem;
+  transform: translate(-30%, -40%);
+}
+
+/* Carousel */
+.carousel-img {
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+.caption-bg {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  padding: 10px 20px;
+  bottom: 40px;
+}
+
+/* Beneficios */
+.beneficio i { font-size: 2rem; color: var(--purple); }
+
+/* Tarjetas */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4);
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.badge-hot {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+}
+.precio-anterior {
+  text-decoration: line-through;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* Formularios del catálogo */
+.form-control, .form-select {
+  background-color: var(--bg-card);
+  border-color: var(--purple);
+  color: #fff;
+}
+.form-control:focus, .form-select:focus {
+  background-color: var(--bg-card);
+  color: #fff;
+  border-color: var(--purple-dark);
+  box-shadow: 0 0 0 0.2rem rgba(139, 92, 246, 0.25);
+}
+.form-control::placeholder { color: #8d8da3; }
+
+/* Carrito */
+.item-carrito { border-bottom: 1px solid #2d2d44; }
+
+/* Footer */
+.footer-link {
+  color: #adb5bd;
+  text-decoration: none;
+}
+.footer-link:hover { color: var(--purple); }
+
+/* Botón volver arriba */
+#btnArriba {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+  z-index: 1030;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .carousel-img { height: 250px; }
+  .caption-bg p { display: none; }
+}
+
+/* Ajuste de encuadre para imágenes cuyo título quedaba cortado */
+.card-img-top[src$="zelda-totk.jpg"] { object-position: center 80%; }
+.card-img-top[src$="elden-ring.jpg"] { object-position: center top; }
